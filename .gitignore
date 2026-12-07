@@ -1,0 +1,21 @@
+# Model weights, checkpoints, raw binaries, and datasets
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npz
+*.npy
+*.h5
+*.tar.gz
+*.zip
+*.pdf
+
+runs/
+data/
+vault_export/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+pid
